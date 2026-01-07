@@ -141,3 +141,21 @@ and don`t forgot add this in tsconfig.json
       "build": "yarn tsc && tsc-alias"
     }
   ```
+
+  -----------------------------------------------------------
+
+  ** if you have database and tables, you can use ``` npx prisma db pull ``` to generate prisma schema from database
+
+  ** also update client
+  ```bash
+  generator client {
+    provider = "prisma-client-js"
+  }
+ ```
+  some command
+  ```bash
+    npx prisma migrate reset
+    npx prisma migrate dev
+    npx prisma generate
+  ```
+ 

@@ -14,12 +14,5 @@ function required(key: string): string {
 export const config = {
   env: required('NODE_ENV'),
   port: Number(required('PORT')),
-
-  db: {
-    host: required('DB_HOST'),
-    port: Number(required('DB_PORT')),
-    user: required('DB_USER'),
-    password: required('DB_PASSWORD'),
-    name: required('DB_NAME'),
-  },
+  database_url: required('DATABASE_URL'),
 };

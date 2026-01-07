@@ -1,7 +1,7 @@
 import Transport from "winston-transport";
 import { config } from "@/config/index";
 import winston from "winston";
-import { pool } from "@/db/index";
+import { prisma } from "@/db/prisma";
 import path from "path";
 
 export class DbTransport extends Transport {
@@ -11,11 +11,13 @@ export class DbTransport extends Transport {
     const { level, message, timestamp } = info;
 
     try {
-      await pool.query(
-        `INSERT INTO logs(level, message, created_at)
-         VALUES ($1, $2, $3)`,
-        [level, message, timestamp]
-      );
+      await prisma.log.create({
+        data: {
+          level,
+          message,
+          createdAt: new Date(timestamp),
+        },
+      });
     } catch (err) {
       console.error("DB log failed:", err);
     }
@@ -56,9 +58,9 @@ export const logger = winston.createLogger({
     }),
 
     // 🔹 Custom DB transport (critical logs)
-    // new DbTransport({
-    //   level: "error",
-    // }),
+    new DbTransport({
+      level: "error",
+    }),
   ],
 
   exitOnError: false,
