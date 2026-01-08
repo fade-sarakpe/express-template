@@ -2,7 +2,6 @@ import { UserRepository } from "@/repositories/UserRepository";
 import { UserRepositoryImpl } from "@/repositories/UserRepositoryImpl";
 import { CreateUserDto } from "@/dtos/user.dto";
 import { User } from "@prisma/client";
-import { prisma } from "@/db/prisma";
 
 export class UserService {
     private userRepository: UserRepository;
