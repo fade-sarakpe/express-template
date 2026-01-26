@@ -1,5 +1,5 @@
-import { errorMiddleware } from "./middlewares/error.middleware";
-import { Routes } from "./interfaces/routes.interface";
+import { errorMiddleware } from "@/shared/middlewares/error.middleware";
+import { Routes } from "@/shared/interfaces/routes.interface";
 import cookieParser from "cookie-parser";
 import compression from "compression";
 import express from "express";

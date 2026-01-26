@@ -1,7 +1,7 @@
 import { NextFunction, Request, Response } from "express";
-import { UserService } from "@/services/user.services";
-import { CreateUserDto } from "@/dtos/user.dto";
-import { validateDto } from "@/utils/validateDto";
+import { validateDto } from "@/shared/utils/validateDto";
+import { UserService } from "./user.services";
+import { CreateUserDto } from "./user.dto";
 
 export class UserController {
   private UserService = new UserService();

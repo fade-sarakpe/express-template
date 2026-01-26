@@ -57,7 +57,9 @@
       "@/config/*": ["config/*"],
       "@/models/*": ["models/*"],
       "@/dtos/*": ["dtos/*"],
-      "@/interfaces/*": ["interfaces/*"]
+      "@/interfaces/*": ["interfaces/*"],
+      "@/modules/*": ["modules/*"],
+      "@/shared/*": ["shared/*"]
     }
   }
 }

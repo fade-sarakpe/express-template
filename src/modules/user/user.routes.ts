@@ -1,6 +1,6 @@
+import { Routes } from "shared/interfaces/routes.interface";
+import { UserController } from "./user.controller";
 import { Router } from "express";
-import { Routes } from "@/interfaces/routes.interface";
-import { UserController } from "@/controllers/user.controller";
 
 export class UserRoute implements Routes {
     public path = "/users";

@@ -1,5 +1,5 @@
 import { App } from './app';
-import { UserRoute } from './routes/user.routes';
+import { UserRoute } from '@/modules/user/user.routes';
 import 'reflect-metadata';
 
 const app = new App([

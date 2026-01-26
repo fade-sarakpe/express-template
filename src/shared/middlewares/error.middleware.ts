@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from "express";
-import { AppError } from "@/errors/AppError";
-import { logger } from "@/utils/logger";
+import { AppError } from "shared/errors/AppError";
+import { logger } from "shared/utils/logger";
 
 export const errorMiddleware = ( err: Error, req: Request, res: Response, next: NextFunction ) => {
   const status: number = err instanceof AppError ? err.status : 500;
