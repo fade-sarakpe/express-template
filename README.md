@@ -158,4 +158,10 @@ and don`t forgot add this in tsconfig.json
     npx prisma migrate dev
     npx prisma generate
   ```
- 
+  -----------------------------------------------------------
+
+  to connect from prisma to neon + migrate db 
+  https://neon.com/docs/guides/prisma
+  https://neon.com/docs/import/migrate-from-postgres
+
+  -----------------------------------------------------------
