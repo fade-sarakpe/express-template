@@ -45,19 +45,10 @@
     "emitDecoratorMetadata": true,
     "baseUrl": "./src",
     "paths": {
-      "@/controllers/*": ["controllers/*"],
-      "@/services/*": ["services/*"],
-      "@/repositories/*": ["repositories/*"],
-      "@/middlewares/*": ["middlewares/*"],
-      "@/utils/*": ["utils/*"],
-      "@/errors/*": ["errors/*"],
       "@/db/*": ["db/*"],
       "@/db": ["db/index"],
       "@/config": ["config/index"],
       "@/config/*": ["config/*"],
-      "@/models/*": ["models/*"],
-      "@/dtos/*": ["dtos/*"],
-      "@/interfaces/*": ["interfaces/*"],
       "@/modules/*": ["modules/*"],
       "@/shared/*": ["shared/*"]
     }
